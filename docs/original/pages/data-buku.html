@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="E-Library Admin Panel - sistem informasi perpustakaan digital.">
+  <title>Data Buku | E-Library</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+<div class="app">
+  <aside class="sidebar" aria-label="Navigasi admin">
+    <a class="brand" href="../index.html"><span class="brand-icon"><span class="material-symbols-outlined" aria-hidden="true">local_library</span></span><span>E-Library<small>Admin Panel Perpustakaan</small></span>
+      </a>
+    <nav aria-label="Menu utama">
+      <a class="nav-link" href="../index.html"><span class="material-symbols-outlined" aria-hidden="true">dashboard</span>Dashboard</a><p class="nav-group">Data Master</p>
+      <a class="nav-link active" href="../pages/data-buku.html" aria-current="page"><span class="material-symbols-outlined" aria-hidden="true">menu_book</span>Data Buku</a><span class="nav-link" aria-disabled="true" title="Halaman direncanakan pada tahap berikutnya"><span class="material-symbols-outlined" aria-hidden="true">category</span>Kategori Buku</span><span class="nav-link" aria-disabled="true" title="Halaman direncanakan pada tahap berikutnya"><span class="material-symbols-outlined" aria-hidden="true">group</span>Data Anggota</span><p class="nav-group">Transaksi</p><span class="nav-link" aria-disabled="true" title="Halaman direncanakan pada tahap berikutnya"><span class="material-symbols-outlined" aria-hidden="true">outbox</span>Peminjaman</span><span class="nav-link" aria-disabled="true" title="Halaman direncanakan pada tahap berikutnya"><span class="material-symbols-outlined" aria-hidden="true">move_to_inbox</span>Pengembalian</span><p class="nav-group">Laporan</p><span class="nav-link" aria-disabled="true" title="Halaman direncanakan pada tahap berikutnya"><span class="material-symbols-outlined" aria-hidden="true">assessment</span>Laporan Peminjaman</span><span class="nav-link" aria-disabled="true" title="Halaman direncanakan pada tahap berikutnya"><span class="material-symbols-outlined" aria-hidden="true">summarize</span>Laporan Buku</span><p class="nav-group">Pengaturan</p><span class="nav-link" aria-disabled="true" title="Halaman direncanakan pada tahap berikutnya"><span class="material-symbols-outlined" aria-hidden="true">manage_accounts</span>Profil Admin</span>
+      </nav>
+    <p class="sidebar-note">Sistem Informasi<br>Perpustakaan Digital</p>
+  </aside>
+  <div class="workspace">
+    <header class="header">
+      <div class="breadcrumb" aria-label="Breadcrumb"><span>Perpustakaan</span><span class="material-symbols-outlined" aria-hidden="true">chevron_right</span><strong>Data Buku</strong></div>
+      <div class="header-actions">
+        <button class="icon-button notification" type="button" aria-label="Notifikasi"><span class="material-symbols-outlined" aria-hidden="true">notifications</span></button>
+        <div class="profile"><span class="avatar">AP</span><div class="profile-info"><strong>Admin Perpustakaan</strong><small>Administrator</small></div><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></div>
+      </div>
+    </header>
+    <main class="content" id="main-content">
+      <div class="page-heading"><div><h1>Data Buku</h1><p class="subtitle">Kelola koleksi, ketersediaan, dan informasi buku perpustakaan.</p></div><button class="button button-primary" type="button"><span class="material-symbols-outlined" aria-hidden="true">add</span>Tambah Buku</button></div>
+      <div class="collection-summary"><div><span class="material-symbols-outlined" aria-hidden="true">local_library</span><span><strong>84 judul buku</strong> dalam koleksi &bull; 1.248 eksemplar</span></div><span>1.120 tersedia &bull; 128 dipinjam</span></div>
+      <section class="card" aria-label="Koleksi buku">
+        <div class="tabs" aria-label="Filter status buku"><button class="tab active" type="button" aria-pressed="true">Semua Buku <span class="count">84</span></button><button class="tab" type="button" aria-pressed="false">Tersedia <span class="count">78</span></button><button class="tab" type="button" aria-pressed="false">Stok Habis <span class="count">6</span></button></div>
+        <div class="toolbar"><label class="field search-field"><span class="material-symbols-outlined" aria-hidden="true">search</span><input type="search" aria-label="Cari buku" placeholder="Cari judul, penulis, atau kode buku..."></label><label class="field filter-field"><span class="material-symbols-outlined" aria-hidden="true">filter_list</span><select aria-label="Kategori buku"><option>Semua kategori</option><option>Fiksi</option><option>Pengembangan Diri</option><option>Sejarah</option></select></label><button class="button" type="button"><span class="material-symbols-outlined" aria-hidden="true">download</span>Ekspor</button></div>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Tabel koleksi buku"><table class="books-table">
+      <thead>
+      <tr>
+      <th scope="col">Sampul</th>
+      <th scope="col">Judul Buku &darr;</th>
+      <th scope="col">Kategori</th>
+      <th scope="col">Penulis</th>
+      <th scope="col">Stok</th>
+      <th scope="col">Status</th>
+      <th scope="col">Aksi</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td><span class="book-cover" aria-hidden="true">Laskar Pelangi</span>
+      </td>
+      <td><span class="book-title">Laskar Pelangi</span><small>BK-0001 &bull; 2005</small>
+      </td>
+      <td class="muted">Fiksi</td>
+      <td class="muted">Andrea Hirata</td>
+      <td><strong class="">18</strong><span class="muted"> / 24</span><small>eksemplar</small>
+      </td>
+      <td><span class="chip chip-success">Tersedia</span>
+      </td>
+      <td><div class="row-actions"><button class="action" type="button" aria-label="Edit Laskar Pelangi"><span class="material-symbols-outlined" aria-hidden="true">edit</span>Edit</button><button class="action delete" type="button" aria-label="Hapus Laskar Pelangi"><span class="material-symbols-outlined" aria-hidden="true">delete</span>Hapus</button></div>
+      </td>
+      </tr>
+      <tr>
+      <td><span class="book-cover cover-orange" aria-hidden="true">Filosofi Teras</span>
+      </td>
+      <td><span class="book-title">Filosofi Teras</span><small>BK-0002 &bull; 2018</small>
+      </td>
+      <td class="muted">Pengembangan Diri</td>
+      <td class="muted">Henry Manampiring</td>
+      <td><strong class="">12</strong><span class="muted"> / 16</span><small>eksemplar</small>
+      </td>
+      <td><span class="chip chip-success">Tersedia</span>
+      </td>
+      <td><div class="row-actions"><button class="action" type="button" aria-label="Edit Filosofi Teras"><span class="material-symbols-outlined" aria-hidden="true">edit</span>Edit</button><button class="action delete" type="button" aria-label="Hapus Filosofi Teras"><span class="material-symbols-outlined" aria-hidden="true">delete</span>Hapus</button></div>
+      </td>
+      </tr>
+      <tr>
+      <td><span class="book-cover cover-blue" aria-hidden="true">Laut Bercerita</span>
+      </td>
+      <td><span class="book-title">Laut Bercerita</span><small>BK-0003 &bull; 2017</small>
+      </td>
+      <td class="muted">Fiksi</td>
+      <td class="muted">Leila S. Chudori</td>
+      <td><strong class="text-danger">0</strong><span class="muted"> / 12</span><small>eksemplar</small>
+      </td>
+      <td><span class="chip chip-danger">Stok Habis</span>
+      </td>
+      <td><div class="row-actions"><button class="action" type="button" aria-label="Edit Laut Bercerita"><span class="material-symbols-outlined" aria-hidden="true">edit</span>Edit</button><button class="action delete" type="button" aria-label="Hapus Laut Bercerita"><span class="material-symbols-outlined" aria-hidden="true">delete</span>Hapus</button></div>
+      </td>
+      </tr>
+      <tr>
+      <td><span class="book-cover cover-green" aria-hidden="true">Bumi</span>
+      </td>
+      <td><span class="book-title">Bumi</span><small>BK-0004 &bull; 2014</small>
+      </td>
+      <td class="muted">Fiksi</td>
+      <td class="muted">Tere Liye</td>
+      <td><strong class="">9</strong><span class="muted"> / 20</span><small>eksemplar</small>
+      </td>
+      <td><span class="chip chip-success">Tersedia</span>
+      </td>
+      <td><div class="row-actions"><button class="action" type="button" aria-label="Edit Bumi"><span class="material-symbols-outlined" aria-hidden="true">edit</span>Edit</button><button class="action delete" type="button" aria-label="Hapus Bumi"><span class="material-symbols-outlined" aria-hidden="true">delete</span>Hapus</button></div>
+      </td>
+      </tr>
+      <tr>
+      <td><span class="book-cover cover-gold" aria-hidden="true">Negeri 5 Menara</span>
+      </td>
+      <td><span class="book-title">Negeri 5 Menara</span><small>BK-0005 &bull; 2009</small>
+      </td>
+      <td class="muted">Fiksi</td>
+      <td class="muted">Ahmad Fuadi</td>
+      <td><strong class="">14</strong><span class="muted"> / 18</span><small>eksemplar</small>
+      </td>
+      <td><span class="chip chip-success">Tersedia</span>
+      </td>
+      <td><div class="row-actions"><button class="action" type="button" aria-label="Edit Negeri 5 Menara"><span class="material-symbols-outlined" aria-hidden="true">edit</span>Edit</button><button class="action delete" type="button" aria-label="Hapus Negeri 5 Menara"><span class="material-symbols-outlined" aria-hidden="true">delete</span>Hapus</button></div>
+      </td>
+      </tr>
+      <tr>
+      <td><span class="book-cover cover-gray" aria-hidden="true">Atomic Habits</span>
+      </td>
+      <td><span class="book-title">Atomic Habits</span><small>BK-0006 &bull; 2018</small>
+      </td>
+      <td class="muted">Pengembangan Diri</td>
+      <td class="muted">James Clear</td>
+      <td><strong class="">7</strong><span class="muted"> / 10</span><small>eksemplar</small>
+      </td>
+      <td><span class="chip chip-success">Tersedia</span>
+      </td>
+      <td><div class="row-actions"><button class="action" type="button" aria-label="Edit Atomic Habits"><span class="material-symbols-outlined" aria-hidden="true">edit</span>Edit</button><button class="action delete" type="button" aria-label="Hapus Atomic Habits"><span class="material-symbols-outlined" aria-hidden="true">delete</span>Hapus</button></div>
+      </td>
+      </tr>
+      <tr>
+      <td><span class="book-cover cover-brown" aria-hidden="true">Sejarah Indonesia Modern</span>
+      </td>
+      <td><span class="book-title">Sejarah Indonesia Modern</span><small>BK-0007 &bull; 2008</small>
+      </td>
+      <td class="muted">Sejarah</td>
+      <td class="muted">M. C. Ricklefs</td>
+      <td><strong class="">5</strong><span class="muted"> / 8</span><small>eksemplar</small>
+      </td>
+      <td><span class="chip chip-success">Tersedia</span>
+      </td>
+      <td><div class="row-actions"><button class="action" type="button" aria-label="Edit Sejarah Indonesia Modern"><span class="material-symbols-outlined" aria-hidden="true">edit</span>Edit</button><button class="action delete" type="button" aria-label="Hapus Sejarah Indonesia Modern"><span class="material-symbols-outlined" aria-hidden="true">delete</span>Hapus</button></div>
+      </td>
+      </tr>
+      </tbody></table></div>
+        <div class="table-footer pagination-footer"><span>Menampilkan 1&ndash;7 dari 84 judul buku</span>
+      <nav class="pagination" aria-label="Halaman koleksi buku"><select aria-label="Jumlah buku per halaman"><option>7 per halaman</option><option>14 per halaman</option></select><button type="button" aria-label="Halaman sebelumnya"><span class="material-symbols-outlined" aria-hidden="true">chevron_left</span></button><button class="current" type="button" aria-current="page">1</button><button type="button">2</button><button type="button">3</button><span>&hellip;</span><button type="button">12</button><button type="button" aria-label="Halaman berikutnya"><span class="material-symbols-outlined" aria-hidden="true">chevron_right</span></button>
+      </nav></div>
+      </section>
+</main>
+    <footer class="footer"><span>&copy; 2026 E-Library. Sistem Informasi Perpustakaan Digital.</span><span>Stok menunjukkan jumlah tersedia / total eksemplar.</span>
+      </footer>
+  </div>
+</div>
+</body>
+</html>

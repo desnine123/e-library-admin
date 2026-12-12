@@ -1,0 +1,39 @@
+PASS API/halaman terlindungi; konfigurasi di luar public; setup token dan penutupan installer
+PASS Login, cookie HttpOnly/SameSite, statistik database dan Chart.js
+PASS CSRF dan validasi server: duplikasi, stok negatif/pecahan, stok aktif, tanggal, pinjam ganda
+PASS Pencarian, kategori/status, pagination, pengurutan tetap berfungsi
+PASS CRUD tambah/edit 3 master; refresh dan browser independen membaca database yang sama
+PASS Perubahan versi lama ditolak 409 tanpa menimpa data sesi lain
+PASS Pinjam/kembali tersimpan, stok pulih, pengembalian ganda dan hapus riwayat ditolak
+PASS Hapus dan batal pada ketiga master tanpa relasi
+PASS Dua sesi memperebutkan stok terakhir: hanya satu transaksi berhasil, tanpa stok negatif
+PASS Laporan terhubung database, filter tanggal/status, CSV dan PDF cetak
+PASS Profil, backup JSON tanpa hash, ubah password dan pencabutan sesi lain
+PASS HTML tersimpan sebagai teks; string SQL tidak menjadi perintah
+PASS 12 halaman, 4 lebar layar, navigasi mobile tetap berfungsi
+PASS Logout mengakhiri session; password baru dapat login kembali
+PASS Pembatasan percobaan login setelah delapan kegagalan
+PASS Tidak ada uncaught JavaScript error pada seluruh skenario
+{
+  "passed": 16,
+  "checks": [
+    "API/halaman terlindungi; konfigurasi di luar public; setup token dan penutupan installer",
+    "Login, cookie HttpOnly/SameSite, statistik database dan Chart.js",
+    "CSRF dan validasi server: duplikasi, stok negatif/pecahan, stok aktif, tanggal, pinjam ganda",
+    "Pencarian, kategori/status, pagination, pengurutan tetap berfungsi",
+    "CRUD tambah/edit 3 master; refresh dan browser independen membaca database yang sama",
+    "Perubahan versi lama ditolak 409 tanpa menimpa data sesi lain",
+    "Pinjam/kembali tersimpan, stok pulih, pengembalian ganda dan hapus riwayat ditolak",
+    "Hapus dan batal pada ketiga master tanpa relasi",
+    "Dua sesi memperebutkan stok terakhir: hanya satu transaksi berhasil, tanpa stok negatif",
+    "Laporan terhubung database, filter tanggal/status, CSV dan PDF cetak",
+    "Profil, backup JSON tanpa hash, ubah password dan pencabutan sesi lain",
+    "HTML tersimpan sebagai teks; string SQL tidak menjadi perintah",
+    "12 halaman, 4 lebar layar, navigasi mobile tetap berfungsi",
+    "Logout mengakhiri session; password baru dapat login kembali",
+    "Pembatasan percobaan login setelah delapan kegagalan",
+    "Tidak ada uncaught JavaScript error pada seluruh skenario"
+  ]
+}
+PASS Password hash tersimpan; 11 buku tetap ada setelah restart database
+RUNTIME PHP 8.4.27 / MariaDB 11.8.9 / Chromium 131

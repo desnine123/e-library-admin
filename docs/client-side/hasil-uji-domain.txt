@@ -1,0 +1,16 @@
+✔ seed valid; stok sesuai transaksi aktif (2.552074ms)
+✔ CRUD kategori, buku dan anggota tersimpan (3.052877ms)
+✔ pinjam, pengembalian dan pengembalian ganda (1.527184ms)
+✔ stok habis, duplikasi pinjam, tanggal ilegal ditolak (0.49894ms)
+✔ hapus referensi dilindungi termasuk riwayat yang sudah selesai (0.282084ms)
+✔ stok kurang dari peminjaman dan duplikasi email/kategori tidak tersimpan (1.684571ms)
+✔ perubahan tab lain ditolak tanpa menimpa versi terbaru (0.783247ms)
+✔ JSON rusak tidak ditimpa dan storage gagal tidak mengubah state (0.464788ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 145.134634

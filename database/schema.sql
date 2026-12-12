@@ -1,0 +1,57 @@
+-- E-Library / MySQL 8+ atau MariaDB 10.4+. Pilih database dahulu di phpMyAdmin.
+-- Tidak ada DROP DATABASE/TABLE: aman dari penghapusan data tidak sengaja.
+SET NAMES utf8mb4;
+CREATE TABLE IF NOT EXISTS app_meta (
+ id TINYINT UNSIGNED NOT NULL PRIMARY KEY,
+ revision BIGINT UNSIGNED NOT NULL DEFAULT 0
+) ENGINE=InnoDB;
+INSERT IGNORE INTO app_meta (id, revision) VALUES (1,0);
+CREATE TABLE IF NOT EXISTS admins (
+ id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+ name VARCHAR(150) NOT NULL,
+ email VARCHAR(150) NOT NULL UNIQUE,
+ password_hash VARCHAR(255) NOT NULL,
+ session_version INT UNSIGNED NOT NULL DEFAULT 1,
+ created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS categories (
+ id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+ name VARCHAR(80) NOT NULL UNIQUE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS books (
+ id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+ category_id INT UNSIGNED NOT NULL,
+ title VARCHAR(150) NOT NULL,
+ author VARCHAR(150) NOT NULL,
+ publisher VARCHAR(150) NOT NULL,
+ publication_year SMALLINT UNSIGNED NOT NULL,
+ stock INT UNSIGNED NOT NULL,
+ CONSTRAINT fk_books_category FOREIGN KEY (category_id) REFERENCES categories(id) ON DELETE RESTRICT,
+ CONSTRAINT ck_stock CHECK (stock <= 100000)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS members (
+ id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+ name VARCHAR(150) NOT NULL,
+ email VARCHAR(150) NOT NULL UNIQUE,
+ phone VARCHAR(20) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS loans (
+ id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+ member_id INT UNSIGNED NOT NULL,
+ book_id INT UNSIGNED NOT NULL,
+ borrowed_at DATE NOT NULL,
+ due_at DATE NOT NULL,
+ returned_at DATE NULL,
+ CONSTRAINT fk_loans_member FOREIGN KEY (member_id) REFERENCES members(id) ON DELETE RESTRICT,
+ CONSTRAINT fk_loans_book FOREIGN KEY (book_id) REFERENCES books(id) ON DELETE RESTRICT,
+ CONSTRAINT ck_due CHECK (due_at >= borrowed_at),
+ CONSTRAINT ck_returned CHECK (returned_at IS NULL OR returned_at >= borrowed_at),
+ INDEX ix_loans_book_returned (book_id,returned_at),
+ INDEX ix_loans_borrowed (borrowed_at),
+ INDEX ix_loans_due (returned_at,due_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS auth_attempts (
+ key_hash CHAR(64) PRIMARY KEY,
+ attempts INT UNSIGNED NOT NULL DEFAULT 0,
+ window_start BIGINT UNSIGNED NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=ascii;

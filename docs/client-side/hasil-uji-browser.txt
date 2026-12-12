@@ -1,0 +1,31 @@
+PASS Dashboard: statistik dan Chart.js 7/30 hari sesuai data
+PASS Pencarian, filter kategori/status, pagination, pengurutan
+PASS Tambah/edit tiga master, validasi wajib, persistence setelah refresh
+PASS Pinjam/kembali, stok otomatis, pinjaman ganda dan hapus riwayat dilindungi
+PASS Hapus master tanpa relasi, pembatalan dialog, proteksi kategori
+PASS Laporan tanggal/status, ekspor hasil filter, tombol cetak dan rendering PDF
+PASS Profil dan cadangan JSON
+PASS Input HTML ditampilkan sebagai teks, tidak dieksekusi
+PASS Notifikasi perubahan antar-tab
+PASS 12 halaman, 4 lebar layar, menu ponsel dan navigasi
+PASS Chart dan font lokal tanpa permintaan CDN
+PASS Data rusak tidak ditimpa; pesan pemulihan tampil
+PASS Tidak ada uncaught JavaScript error atau HTTP 4xx/5xx
+{
+  "passed": 13,
+  "checks": [
+    "Dashboard: statistik dan Chart.js 7/30 hari sesuai data",
+    "Pencarian, filter kategori/status, pagination, pengurutan",
+    "Tambah/edit tiga master, validasi wajib, persistence setelah refresh",
+    "Pinjam/kembali, stok otomatis, pinjaman ganda dan hapus riwayat dilindungi",
+    "Hapus master tanpa relasi, pembatalan dialog, proteksi kategori",
+    "Laporan tanggal/status, ekspor hasil filter, tombol cetak dan rendering PDF",
+    "Profil dan cadangan JSON",
+    "Input HTML ditampilkan sebagai teks, tidak dieksekusi",
+    "Notifikasi perubahan antar-tab",
+    "12 halaman, 4 lebar layar, menu ponsel dan navigasi",
+    "Chart dan font lokal tanpa permintaan CDN",
+    "Data rusak tidak ditimpa; pesan pemulihan tampil",
+    "Tidak ada uncaught JavaScript error atau HTTP 4xx/5xx"
+  ]
+}

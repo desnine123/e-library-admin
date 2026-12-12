@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="E-Library Admin Panel - sistem informasi perpustakaan digital.">
+  <title>Dashboard | E-Library</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+<div class="app">
+  <aside class="sidebar" aria-label="Navigasi admin">
+    <a class="brand" href="index.html"><span class="brand-icon"><span class="material-symbols-outlined" aria-hidden="true">local_library</span></span><span>E-Library<small>Admin Panel Perpustakaan</small></span>
+      </a>
+    <nav aria-label="Menu utama">
+      <a class="nav-link active" href="index.html" aria-current="page"><span class="material-symbols-outlined" aria-hidden="true">dashboard</span>Dashboard</a><p class="nav-group">Data Master</p>
+      <a class="nav-link" href="pages/data-buku.html"><span class="material-symbols-outlined" aria-hidden="true">menu_book</span>Data Buku</a><span class="nav-link" aria-disabled="true" title="Halaman direncanakan pada tahap berikutnya"><span class="material-symbols-outlined" aria-hidden="true">category</span>Kategori Buku</span><span class="nav-link" aria-disabled="true" title="Halaman direncanakan pada tahap berikutnya"><span class="material-symbols-outlined" aria-hidden="true">group</span>Data Anggota</span><p class="nav-group">Transaksi</p><span class="nav-link" aria-disabled="true" title="Halaman direncanakan pada tahap berikutnya"><span class="material-symbols-outlined" aria-hidden="true">outbox</span>Peminjaman</span><span class="nav-link" aria-disabled="true" title="Halaman direncanakan pada tahap berikutnya"><span class="material-symbols-outlined" aria-hidden="true">move_to_inbox</span>Pengembalian</span><p class="nav-group">Laporan</p><span class="nav-link" aria-disabled="true" title="Halaman direncanakan pada tahap berikutnya"><span class="material-symbols-outlined" aria-hidden="true">assessment</span>Laporan Peminjaman</span><span class="nav-link" aria-disabled="true" title="Halaman direncanakan pada tahap berikutnya"><span class="material-symbols-outlined" aria-hidden="true">summarize</span>Laporan Buku</span><p class="nav-group">Pengaturan</p><span class="nav-link" aria-disabled="true" title="Halaman direncanakan pada tahap berikutnya"><span class="material-symbols-outlined" aria-hidden="true">manage_accounts</span>Profil Admin</span>
+      </nav>
+    <p class="sidebar-note">Sistem Informasi<br>Perpustakaan Digital</p>
+  </aside>
+  <div class="workspace">
+    <header class="header">
+      <div class="breadcrumb" aria-label="Breadcrumb"><span>Perpustakaan</span><span class="material-symbols-outlined" aria-hidden="true">chevron_right</span><strong>Dashboard</strong></div>
+      <div class="header-actions">
+        <button class="icon-button notification" type="button" aria-label="Notifikasi"><span class="material-symbols-outlined" aria-hidden="true">notifications</span></button>
+        <div class="profile"><span class="avatar">AP</span><div class="profile-info"><strong>Admin Perpustakaan</strong><small>Administrator</small></div><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></div>
+      </div>
+    </header>
+    <main class="content" id="main-content">
+      <div class="page-heading"><div><h1>Dashboard</h1><p class="subtitle">Selamat datang kembali, Admin. Berikut ringkasan perpustakaan Anda.</p></div><span class="button"><span class="material-symbols-outlined" aria-hidden="true">calendar_month</span><time datetime="2026-10-06">6 Oktober 2026</time></span></div>
+      <section class="statistics" aria-label="Statistik perpustakaan">
+      <article class="card stat-card"><div class="stat-label">Total Buku<span class="stat-icon "><span class="material-symbols-outlined" aria-hidden="true">menu_book</span></span></div><p class="stat-value">1.248</p><p class="stat-detail">84 judul dalam koleksi</p><p class="stat-change ">+24 bulan ini</p>
+      </article>
+      <article class="card stat-card"><div class="stat-label">Total Anggota<span class="stat-icon "><span class="material-symbols-outlined" aria-hidden="true">group</span></span></div><p class="stat-value">486</p><p class="stat-detail">Anggota perpustakaan aktif</p><p class="stat-change ">+18 bulan ini</p>
+      </article>
+      <article class="card stat-card"><div class="stat-label">Sedang Dipinjam<span class="stat-icon "><span class="material-symbols-outlined" aria-hidden="true">outbox</span></span></div><p class="stat-value">128</p><p class="stat-detail">Termasuk 12 buku terlambat</p><p class="stat-change ">116 tepat waktu</p>
+      </article>
+      <article class="card stat-card"><div class="stat-label">Terlambat<span class="stat-icon danger"><span class="material-symbols-outlined" aria-hidden="true">history</span></span></div><p class="stat-value">12</p><p class="stat-detail">Melewati jatuh tempo</p><p class="stat-change text-danger">Perlu tindak lanjut</p>
+      </article>
+      </section>
+      <div class="dashboard-middle">
+        <section class="card chart-card" aria-labelledby="activity-title"><div class="section-heading"><div><h2 id="activity-title">Aktivitas Peminjaman</h2><p class="subtitle">226 peminjaman dalam 7 hari terakhir</p></div><button class="button" type="button"><span class="material-symbols-outlined" aria-hidden="true">expand_more</span>7 hari terakhir</button></div><div class="chart-placeholder" role="img" aria-label="Placeholder grafik aktivitas peminjaman"><span><span class="material-symbols-outlined" aria-hidden="true">bar_chart</span></span><small>Area grafik aktivitas peminjaman</small></div><div class="chart-caption"><span><span class="legend-dot"></span>Jumlah buku dipinjam</span><span class="trend">&#8599; 15,3% dari minggu sebelumnya</span></div>
+      </section>
+        <section class="card daily-card" aria-labelledby="daily-title"><div class="section-heading"><h2 id="daily-title">Ringkasan Hari Ini</h2><button class="icon-button" type="button" aria-label="Opsi ringkasan"><span class="material-symbols-outlined" aria-hidden="true">more_horiz</span></button></div><p class="daily-date">Selasa, 6 Oktober 2026</p><div class="daily-totals"><div><strong>32</strong><span>Peminjaman</span></div><div><strong>28</strong><span>Pengembalian</span></div></div><div class="notice"><strong><span class="material-symbols-outlined" aria-hidden="true">schedule</span>12 buku belum dikembalikan</strong><p>Ingatkan anggota untuk mengembalikan buku yang melewati jatuh tempo.</p><button type="button" class="action notice-action">Lihat peminjaman &rarr;</button></div>
+      </section>
+      </div>
+      <section class="card" aria-labelledby="recent-title"><div class="section-heading table-heading"><div><h2 id="recent-title">Peminjaman Terbaru</h2><p class="subtitle">Pantau transaksi dan status pengembalian buku.</p></div><button class="button button-text" type="button"><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>Lihat semua</button></div><div class="table-scroll" tabindex="0" role="region" aria-label="Tabel peminjaman terbaru"><table>
+      <thead>
+      <tr>
+      <th scope="col">ID Transaksi</th>
+      <th scope="col">Anggota</th>
+      <th scope="col">Judul Buku</th>
+      <th scope="col">Tgl. Pinjam</th>
+      <th scope="col">Jatuh Tempo</th>
+      <th scope="col">Status</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td><span class="text-primary">PNJ-1026</span>
+      </td>
+      <td>Nadia Putri<small>AGT-0241</small>
+      </td>
+      <td>Laskar Pelangi</td>
+      <td class="muted">06 Okt 2026</td>
+      <td class="muted">13 Okt 2026</td>
+      <td><span class="chip ">Dipinjam</span>
+      </td>
+      </tr>
+      <tr>
+      <td><span class="text-primary">PNJ-1025</span>
+      </td>
+      <td>Rizky Pratama<small>AGT-0187</small>
+      </td>
+      <td>Filosofi Teras</td>
+      <td class="muted">06 Okt 2026</td>
+      <td class="muted">13 Okt 2026</td>
+      <td><span class="chip ">Dipinjam</span>
+      </td>
+      </tr>
+      <tr>
+      <td><span class="text-primary">PNJ-1024</span>
+      </td>
+      <td>Siti Aisyah<small>AGT-0312</small>
+      </td>
+      <td>Bumi</td>
+      <td class="muted">05 Okt 2026</td>
+      <td class="muted">12 Okt 2026</td>
+      <td><span class="chip ">Dipinjam</span>
+      </td>
+      </tr>
+      <tr>
+      <td><span class="text-primary">PNJ-0998</span>
+      </td>
+      <td>Ahmad Fauzan<small>AGT-0096</small>
+      </td>
+      <td>Laut Bercerita</td>
+      <td class="muted">27 Sep 2026</td>
+      <td class="text-danger">04 Okt 2026</td>
+      <td><span class="chip chip-danger">Terlambat</span>
+      </td>
+      </tr>
+      <tr>
+      <td><span class="text-primary">PNJ-0991</span>
+      </td>
+      <td>Dewi Lestari<small>AGT-0154</small>
+      </td>
+      <td>Negeri 5 Menara</td>
+      <td class="muted">26 Sep 2026</td>
+      <td class="muted">03 Okt 2026</td>
+      <td><span class="chip chip-success">Dikembalikan</span>
+      </td>
+      </tr>
+      </tbody></table></div><div class="table-footer">5 transaksi ditampilkan &bull; Diperbarui hari ini, 14.30 WIB</div>
+      </section>
+</main>
+    <footer class="footer"><span>&copy; 2026 E-Library. Sistem Informasi Perpustakaan Digital.</span><span>Tampilan statis &bull; Milestone 2</span>
+      </footer>
+  </div>
+</div>
+</body>
+</html>

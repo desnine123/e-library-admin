@@ -1,0 +1,2 @@
+# Root repository bukan document root. Arahkan hosting ke public/.
+Require all denied

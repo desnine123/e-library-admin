@@ -1,0 +1,8 @@
+Options -Indexes
+DirectoryIndex index.php index.html
+<IfModule mod_headers.c>
+ Header always set X-Content-Type-Options "nosniff"
+</IfModule>
+<IfModule mod_authz_core.c>
+ Require all granted
+</IfModule>
