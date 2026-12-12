@@ -2,6 +2,31 @@
 
 **Pemrograman Web 2 · Presensi 11 · Sistem Informasi Perpustakaan Digital**
 
+## 🔑 AKSES DEMO UNTUK DOSEN
+
+Silakan gunakan akun berikut untuk mengakses aplikasi E-Library Admin.
+
+**LINK WEBSITE:**  
+https://e-library-admin.freedev.app
+
+| Keterangan | Akun Demo |
+|---|---|
+| Role | Admin |
+| Email | Admin123@gmail.com |
+| Password | Admin1234567 |
+
+**Cara Login:**
+1. Buka link website E-Library.
+2. Masukkan email dan password di atas.
+3. Klik tombol **Login**.
+4. Dashboard Admin akan terbuka.
+
+Akun ini disediakan untuk keperluan demonstrasi dan penilaian tugas Pemrograman Web 2.
+
+---
+
+
+
 E-Library Admin Panel merupakan aplikasi administrasi perpustakaan digital yang dikembangkan menggunakan **PHP Native, PDO, dan MySQL/MariaDB**. Aplikasi ini membantu pengelolaan data buku, kategori, anggota, peminjaman, dan pengembalian dalam satu sistem terpusat.
 
 Versi ini melanjutkan proyek HTML/CSS/JavaScript sebelumnya. Tampilan Material Design 3, Chart.js, desain, dan dokumentasi awal dipertahankan. Data utama tidak lagi menggunakan `localStorage`; akun admin dan data operasional disimpan di database.
@@ -219,7 +244,7 @@ Tanggal bisnis memakai **Asia/Jakarta** dan tanggal server; browser menerima `se
 ## Pengumpulan
 
 - **GitHub Repository:** https://github.com/desnine123/e-library-admin
-- **Link Hosting:** akan ditambahkan setelah aplikasi berhasil di-deploy ke hosting PHP dan MySQL/MariaDB.
+- **Link Hosting:** https://e-library-admin.freedev.app
 - **Link Figma:** https://www.figma.com/design/hdXNDcBzO6hDmFV3FsbxOe/Untitled?node-id=0-1
 
 Repository GitHub berisi source code dan dokumentasi proyek. Link hosting digunakan untuk membuka serta mencoba aplikasi secara langsung setelah deployment selesai. Berikan kredensial demo admin kepada dosen secara terpisah; jangan mencantumkan password di repository publik.
